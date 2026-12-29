@@ -1,0 +1,12 @@
+"""Catch an error instead of crashing."""
+
+
+def safe_divide(a, b):
+    try:
+        return a / b
+    except ZeroDivisionError:
+        return "cannot divide by zero"
+
+
+print(safe_divide(10, 4))
+print(safe_divide(10, 0))
